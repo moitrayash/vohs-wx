@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-06T02:38:07.007Z",
+ "generatedAt": "2026-12-06T10:52:50.754Z",
  "station": "VOHS",
- "metar": "METAR VOHS 060230Z 14005KT 3000 BR FEW010 SCT100 20/15 Q1018 NOSIG",
+ "metar": "METAR VOHS 061030Z 08008KT 5000 HZ FEW015 SCT100 28/12 Q1015 NOSIG",
  "notams": [],
  "notamError": "Error: NOTAM HTTP 403"
 }
