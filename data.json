@@ -1,8 +1,7 @@
 {
- "generatedAt": "2026-12-22T22:32:37.044Z",
+ "generatedAt": "2026-12-23T02:47:39.259Z",
  "station": "VOHS",
- "metar": "",
- "metarError": "TypeError: fetch failed",
+ "metar": "METAR VOHS 230230Z VRB02KT 1200 R09R/1500 R27L/1800 BR FEW010 SCT100 18/17 Q1019 NOSIG",
  "notams": [],
  "notamError": "Error: NOTAM HTTP 403"
 }
